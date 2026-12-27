@@ -15,6 +15,8 @@ The scored tables the paper reports. The four open-test tables (Schema A, Schema
 | Test 05 | 240 | | | 232 (96.7%) |
 | Test 06 | 240 | | | 168 (70.0%) |
 
+The row "Schema A, copy removed" holds the original scores. The corrected ones are 120 (50.0%) valid and 29 (12.1%) rule-derived, in `results/scoring_review/r7/CORRECTED_SUMMARY.md`.
+
 `MANIFEST.csv` holds the same counts with each file's md5 prefix and is written by the scorer from the tables. `scoring_summary.csv` counts every score column of the ten core tables.
 
 | Command | Does |
